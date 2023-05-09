@@ -1,4 +1,4 @@
-Welcome to the mandelbulb wiki!
+Welcome to the mandelbulb wiki! See the _MandelBulb Math_ section for an explanation of the math.
 
 # Sources Used
 * [rendering](https://www.skytopia.com/project/fractal/mandelbulb.html) made in the tutorial<br>
